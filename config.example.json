@@ -1,0 +1,7 @@
+{
+  "pushRepo": "C:/path/to/your/backend-repo",
+  "deployHost": "user@your-server",
+  "deployDir": "/var/www/your-app",
+  "deployPm2App": "your-pm2-app",
+  "cardQueueDir": "C:/path/to/your/backend-repo"
+}

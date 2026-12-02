@@ -1,0 +1,29 @@
+{
+  "name": "whatsapp-bridge",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "login": "node login.mjs",
+    "server": "node server.mjs",
+    "allowlist:all": "node allowlist-all.mjs",
+    "daemon": "node daemon.mjs",
+    "stop": "node stop.mjs",
+    "auto-reply": "node auto-reply.mjs",
+    "auto-reply:stop": "node auto-reply-stop.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "baileys": "^7.0.0-rc14",
+    "pino": "^10.4.0",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0",
+    "zod": "^4.6.7"
+  }
+}

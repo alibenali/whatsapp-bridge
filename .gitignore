@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# WhatsApp login (session keys) - never commit
+auth/
+link-qr.png
+
+# Runtime data: messages, contacts, groups, media
+store/
+
+# Your contact list and machine-specific settings
+allowlist.json
+allowlist.backup.json
+allowlist.before-*.json
+config.local.json
+
+# Bot prompts, workspaces, logs and per-contact state
+auto-reply/
+
+# Daemon runtime files
+daemon-token
+daemon.log
+daemon.pid
+*.log
+*.pid
+
+# Local backups
+*.before-*.mjs
+*.backup.mjs
